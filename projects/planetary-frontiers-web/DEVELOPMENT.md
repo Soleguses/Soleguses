@@ -286,7 +286,7 @@ Stage 1-1. A critical navigation artifact received an energy-field protection
 system, stronger physical knockback and revised mission-failure logic to prevent
 premature collection through destruction of its support.
 
-The current working build is **v0.8.8f**.
+At the end of this development cycle, **v0.8.8f** was recorded as the working build.
 
 ## Current direction
 
@@ -322,5 +322,20 @@ greater freedom in the order in which some worlds can be visited.
 **Development started:** May 31, 2026  
 **Original working title:** Planetary Expansion  
 **Current title:** Planetary Frontiers  
-**Current build:** v0.8.8f  
+**Latest-numbered documented checkpoint:** v0.8.8f  
 **Status:** Active development
+
+## Archive and prototype development – December 2026
+
+The historical source archive has been expanded with recovered v0.8.0d and v0.8.1f snapshots. An earlier city-demo source, whose filename mentions both v0.1 and v0.2, identifies itself internally as v0.2; the exact first v0.1 source remains to be verified.
+
+A dedicated development structure now supports separate level prototypes and multiple independent implementations of the same stage. The current design material covers the industrial complex of NEX-17, Desert Planet, Asteroid Mine and Horror Biomechanics.
+
+The planned initial browser demo comprises all four stages of **Level 1 – Abandoned City** and the first stage of **Level 2 – Desert Planet**. Asteroid Mine remains Level 3. This is a release target, not an announcement of a completed demo. The complete game is planned for Steam; its full source is not intended for public distribution.
+
+[Return to project page](README.md)
+
+---
+
+02.12.2026 22:59 EET  
+By Solegus / GPT-6.2

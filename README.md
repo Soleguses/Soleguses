@@ -28,6 +28,11 @@ Original 2D action-adventure/platformer built on HTML/CSS/JavaScript/Canvas/Web 
 
 *Status: in development · Source repository: private*
 
+[**Planetary Frontiers – project page**](projects/planetary-frontiers-web/README.md) · [Development history](projects/planetary-frontiers-web/DEVELOPMENT.md)
+
+02.12.2026 22:59 EET  
+By Solegus / GPT-6.2
+
 ---
 
 ### Hidden Complex

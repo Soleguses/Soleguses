@@ -1,110 +1,69 @@
-# Planetary Frontiers
+<h1 align="center">PLANETARY FRONTIERS</h1>
 
-**Original 2D science-fiction action-adventure / platformer**
+<p align="center"><strong>Original 2D science-fiction action-adventure / platformer</strong><br>
+Exploration · Procedural worlds · Technological mysteries</p>
 
-**HTML5 · CSS · JavaScript · Canvas · Web Audio API**
+<p align="center"><img src="../../assets/projects/01_Planetary_Frontiers_presentation_screenshot.jpg" alt="Planetary Frontiers – in-game development screenshot" width="860"></p>
 
-## Overview
+<p align="center"><strong>In development</strong> · Solegus / SHONexus · Since May 31, 2026</p>
 
-**Planetary Frontiers** is an original 2D science-fiction action-adventure/platformer developed by Solegus under the SHONexus project umbrella.
+<p align="center"><code>HTML5</code> · <code>CSS</code> · <code>JavaScript</code> · <code>Canvas 2D</code> · <code>Web Audio API</code></p>
 
-Development began on **May 31, 2026**, with the first prototype build, v0.1.
+[**Development history**](DEVELOPMENT.md) · [SHONexus project portfolio](../../README.md)
 
-The game follows **Nich Ozimov**, an Earth researcher from the year 2162. During an experimental transit through an Einstein–Rosen bridge, his research shuttle is thrown into an unknown region of the Milky Way and severely damaged by a meteor storm.
+## The expedition
 
-With limited energy and life-support resources, Nich must explore unfamiliar planets and artificial structures, recover technological components, establish local portals, restore access to his shuttle, and uncover the nature of the region into which the failed experiment has taken him.
+**2162.** During an experimental transit through an Einstein–Rosen bridge, Earth researcher **Nich Ozimov** and his shuttle are thrown into an unknown sector of the Milky Way. A meteor storm severely damages the vessel, leaving its life-support and energy systems unstable.
 
-## Current development state
+To survive and uncover the nature of this unfamiliar region, Nich must explore distant worlds and artificial structures, recover technological components and establish local portals. His multifunctional **Mnemosyne ER scanner** is a research device, technical tool and energy weapon.
 
-The project is actively in development.
+## Gameplay and design
 
-The current working branch has reached the **v0.8.8f** prototype generation and presently focuses on **Level 1 – Abandoned City Gate**, a four-stage opening world set on the ruined planet **NEX-17**.
+| Exploration | Action & interaction |
+| --- | --- |
+| Multi-stage worlds, layered environments and platforming | Energy pulses, laser, shield and distinct hostile machines |
+| Artifacts, portals and environmental storytelling | Environmental puzzles, technical devices and boss encounters |
+| Future star map and broader planetary exploration | Unlockable capabilities and interactive computer terminals |
 
-The playable development build currently contains the first two major stages of Level 1. Stage 1-3 and Stage 1-4 are being designed as further parts of the same world, while design prototypes for subsequent levels and planets are also being developed, including their own environments, gameplay mechanics and distinctive features.
+The game is inspired by the expressive gameplay of classic side-scrolling adventures while developing an original universe, narrative and procedural visual identity.
 
-## Gameplay
+## The opening expedition – NEX-17
 
-Planetary Frontiers combines side-scrolling exploration, platforming, environmental interaction and combat.
+A ruined technological civilization, abandoned urban districts, toxic terrain, surviving machines and planetary AI systems define the opening world.
 
-The core gameplay includes:
+| Stage | Environment | Development status |
+| :---: | --- | --- |
+| 1-1 | Abandoned City / Sunset | Substantially developed |
+| 1-2 | Abandoned City / Night | Substantially developed |
+| 1-3 | Industrial Complex | Design and prototyping |
+| 1-4 | Planetary AI encounter | Planned |
 
-- exploration of multi-stage planetary environments;
-- platforming and traversal through hazardous areas;
-- collection of technological artifacts and components;
-- combat with autonomous machines and other hostile entities;
-- environmental puzzles and mission-specific interactions;
-- local portal activation and progression between areas;
-- unlockable equipment capabilities;
-- battles with varied bosses;
-- narrative terminals, including simulations of retro computer interfaces;
-- dialogue and environmental storytelling.
+## Demo and future worlds
 
-The long-term structure is designed to expand beyond linear stage progression into broader exploration between different planets and locations.
+The planned browser demo covers **all four NEX-17 stages** and **Stage 2-1 – Desert Planet**.
 
-## Technology
+| Level 1 | Level 2 |
+| --- | --- |
+| 1-1 → 1-2 → 1-3 → 1-4 | 2-1 · Desert Planet |
+| Abandoned City | Ruins, dunes, sandstorms and ancient structures |
 
-The current version is developed as a self-contained browser game using:
+The wider game is planned around ten levels/worlds, with distinct environments and mechanics. Separate design and gameplay laboratories also explore the low-gravity asteroid mine (Level 3) and a biomechanically infested space station (Level 4).
 
-- HTML5;
-- CSS;
-- JavaScript;
-- Canvas 2D;
-- Web Audio API.
+The demo has not been released yet. Publication-ready demo files are planned for this existing project section after completion and testing. The complete game is intended for Steam; its full source code is not planned for public distribution.
 
-The project currently emphasizes procedural generation and code-driven visual implementation, deliberately avoiding dependence on external sprite libraries.
+## Procedural technology
 
-Characters, enemies, environments, visual effects, interfaces and sound systems are prototyped directly in code.
+The current development format is a self-contained browser game. Characters, autonomous enemies, multilayer parallax environments, portal effects, interfaces, music and sound are generated or rendered directly in code. Independent laboratories are used to develop and compare systems before integration.
 
-Contemporary LLMs are also used as development tools for iterative coding, technical analysis, prototyping, and design exploration, alongside hands-on engineering work, testing, evaluation, and integration of the results.
-
-## Procedural development
-
-Planetary Frontiers is also used as an experimental environment for procedural game-development techniques.
-
-Separate internal development laboratories have been created for areas such as:
-
-- character rendering and animation;
-- enemy visual design;
-- level-layout analysis;
-- interface systems;
-- environmental backgrounds;
-- procedural audio;
-- interactive terminals and in-world computer systems.
-
-Successful experimental systems are gradually integrated into the main game build.
-
-## Level 1 – Abandoned City Gate
-
-The first game world is **NEX-17**, home to the remnants of a ruined technological civilization and a still-active planetary AI. Its surface contains abandoned cities, damaged infrastructure, toxic areas, surviving autonomous machines, and traces of a catastrophic past.
-
-The planned Level 1 structure consists of four stages:
-
-**Stage 1-1** – the ruined city during sunset, introducing exploration, artifacts, environmental hazards, machines and basic mission systems.
-
-**Stage 1-2** – the city at night, expanding combat, enemy behavior, environmental interaction and technological systems.
-
-**Stage 1-3** – an industrial complex beneath the city, moving exploration into the surviving technological infrastructure of NEX-17.
-
-**Stage 1-4** – a further descent into the history and surviving systems of the planet, including a major encounter connected to the civilization that once controlled the city.
+Development combines hands-on engineering, manual testing, LLM-assisted coding, artistic experimentation and selective integration.
 
 ## Development history
 
-Planetary Frontiers existed as an active local development project before its public GitHub documentation was created.
+Planetary Frontiers began as **Planetary Expansion** on May 31, 2026. The [development log](DEVELOPMENT.md) documents twelve major milestones and the project's evolution through the v0.8.8f checkpoint. Independent world prototyping and source-archive organization continue in parallel.
 
-Earlier builds, prototypes and experimental branches are therefore being documented retrospectively from archived development versions and project records rather than reconstructed as artificial historical Git commits.
-
-A separate public development log documents the major stages of this evolution.
-
-## Source availability
-
-The game source code and playable development builds are currently **not publicly available**.
-
-This repository section documents the project, its design, development process and selected development milestones while the active source remains private.
+**Developer:** Solegus · **Project umbrella:** SHONexus · **Status:** Active development
 
 ---
 
-**Developer:** Solegus  
-**Project umbrella:** SHONexus  
-**Development started:** May 31, 2026  
-**Status:** In development  
-**Current build:** v0.8.8f
+02.12.2026 22:59 EET  
+By Solegus / GPT-6.2
