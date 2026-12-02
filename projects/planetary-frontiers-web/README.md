@@ -49,7 +49,7 @@ The planned browser demo covers **all four NEX-17 stages** and **Stage 2-1 – D
 
 The wider game is planned around ten levels/worlds, with distinct environments and mechanics. Separate design and gameplay laboratories also explore the low-gravity asteroid mine (Level 3) and a biomechanically infested space station (Level 4).
 
-The demo has not been released yet. Publication-ready demo files are planned for this existing project section after completion and testing. The complete game is intended for Steam; its full source code is not planned for public distribution.
+The demo has not been released yet. Publication-ready demo files are planned for a dedicated public repository, Planetary-Frontiers-Demo, after completion and testing. This project section remains the presentation and development overview. The complete game is intended for Steam; its full source code is not planned for public distribution.
 
 ## Procedural technology
 
@@ -65,5 +65,5 @@ Planetary Frontiers began as **Planetary Expansion** on May 31, 2026. The [devel
 
 ---
 
-02.12.2026 22:59 EET  
+03.12.2026 00:59 EET  
 By Solegus / GPT-6.2
